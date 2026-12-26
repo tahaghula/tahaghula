@@ -15,6 +15,7 @@ What went wrong is written down too: [lessons from hold-my-push](https://github.
 
 ## Now
 
+- **A tutoring marketplace for Oman,** in Arabic and English, for web and phone. The code is private and it hasn't launched.
 - **My own AI assistant,** built to ask me before it does anything risky. I'm still tightening its rules.
 - **Software development intern at [ElectraGlobe](https://electraglobe.com),** a renewable-energy engineering company in Australia,
   on its website and two products, CableHero and Drox.
