@@ -8,6 +8,7 @@ Python. I'm in my final year of Computer Science at Taylor's University in Malay
 | | What it does | How far it's proven |
 |---|---|---|
 | **[hold-my-push](https://github.com/tahaghula/hold-my-push)** | Lets a coding agent run the safe commands and asks you about the risky ones. [Try to sneak one past it](https://tahaghula.github.io/hold-my-push/) | 149 of 150 risky commands stopped on the first run. [What that doesn't show](https://github.com/tahaghula/hold-my-push/blob/main/docs/how-it-was-measured.md) |
+| **[beat-the-planner](https://github.com/tahaghula/beat-the-planner)** | A game: pick a database index and race it against a real PostgreSQL. [Play it in your browser](https://tahaghula.github.io/beat-the-planner/) | Every count comes from the database while you play, and is tested again before each release. [How it was measured](https://github.com/tahaghula/beat-the-planner/blob/main/docs/how-it-was-measured.md) |
 | **[activity-recognition](https://github.com/tahaghula/activity-recognition)** | Tells from a phone's sensors what a person it has never met is doing | 95% on nine new people, not the 98% you get by mixing people up. [How it was measured](https://github.com/tahaghula/activity-recognition/blob/main/docs/how-it-was-measured.md) |
 | **[cited-cv](https://github.com/tahaghula/cited-cv)** | Builds a CV in which every line points at its evidence, then reads the PDF back like a screening system | Tested on Linux, macOS and Windows. Not tried in a real company's system |
 
