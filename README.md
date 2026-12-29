@@ -1,28 +1,24 @@
 # Taha Ghula
 
-Full-stack and AI engineer. I build web apps, mobile apps and AI agents, mostly in TypeScript, React, Node.js, PostgreSQL and
-Python. I'm in my final year of Computer Science at Taylor's University in Malaysia.
+I'm a full-stack and AI engineer finishing my Computer Science degree at Taylor's University in Malaysia. I work mostly in TypeScript and Python, with React, Node.js and PostgreSQL.
 
-## Projects
+**[Tour my portfolio](https://tahaghula.github.io/)** · [Browse all projects](https://tahaghula.github.io/everything.html) · [CV (PDF)](https://tahaghula.github.io/content/slots/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/taha-ghula/)
 
-| | What it does | How far it's proven |
-|---|---|---|
-| **[hold-my-push](https://github.com/tahaghula/hold-my-push)** | Lets a coding agent run the safe commands and asks you about the risky ones. [Try to sneak one past it](https://tahaghula.github.io/hold-my-push/) | 149 of 150 risky commands stopped on the first run. [What that doesn't show](https://github.com/tahaghula/hold-my-push/blob/main/docs/how-it-was-measured.md) |
-| **[beat-the-planner](https://github.com/tahaghula/beat-the-planner)** | A game: pick a database index and race it against a real PostgreSQL. [Play it in your browser](https://tahaghula.github.io/beat-the-planner/) | Every count comes from the database while you play, and is tested again before each release. [How it was measured](https://github.com/tahaghula/beat-the-planner/blob/main/docs/how-it-was-measured.md) |
-| **[one-yes](https://github.com/tahaghula/one-yes)** | A refund agent that asks a person first, built with LangGraph and by hand | Killed at 164 moments, and each time it paid the one approved refund, once. [What the comparison showed](https://github.com/tahaghula/one-yes#what-i-found) |
-| **[sold-twice](https://github.com/tahaghula/sold-twice)** | Try to sell the last ticket twice, then see which fixes really work. [Play it in your browser](https://tahaghula.github.io/sold-twice/) | All 280 orders replayed on a real PostgreSQL. [How it was measured](https://github.com/tahaghula/sold-twice/blob/main/docs/how-it-was-measured.md) |
-| **[activity-recognition](https://github.com/tahaghula/activity-recognition)** | Tells from a phone's sensors what a person it has never met is doing | 95% on nine new people, not the 98% you get by mixing people up. [How it was measured](https://github.com/tahaghula/activity-recognition/blob/main/docs/how-it-was-measured.md) |
-| **[cited-cv](https://github.com/tahaghula/cited-cv)** | Builds a CV in which every line points at its evidence, then reads the PDF back like a screening system | Tested on Linux, macOS and Windows. Not tried in a real company's system |
+## Try a project
 
-What went wrong is written down too: [lessons from hold-my-push](https://github.com/tahaghula/hold-my-push/blob/main/docs/lessons.md).
+**[Beat the Planner](https://tahaghula.github.io/beat-the-planner/)** — Can you pick a better index than PostgreSQL? The game runs PostgreSQL in your browser. Pick an index, compare page reads and open the query plan to see why it won or lost. [Code](https://github.com/tahaghula/beat-the-planner) · [How I measured it](https://github.com/tahaghula/beat-the-planner/blob/main/docs/how-it-was-measured.md)
 
-## Now
+**[Sold Twice](https://tahaghula.github.io/sold-twice/)** — Two buyers want the last ticket. Choose the order of their actions and see when a double booking becomes possible. The game simulates the database in JavaScript. The tests compare all 280 possible sequences with PostgreSQL. [Code](https://github.com/tahaghula/sold-twice) · [How I checked the simulation](https://github.com/tahaghula/sold-twice/blob/main/docs/how-it-was-measured.md)
 
-- **A tutoring marketplace for Oman,** in Arabic and English, for web and phone. The code is private and it hasn't launched.
-- **My own AI assistant,** built to ask me before it does anything risky. I'm still tightening its rules.
-- **Software development intern at [ElectraGlobe](https://electraglobe.com),** a renewable-energy engineering company in Australia,
-  on its website and two products, CableHero and Drox.
+## AI and data
 
-## Contact
+- **[One Yes](https://github.com/tahaghula/one-yes)** asks for approval before issuing a refund. I built it with LangGraph and again without it. [The crash test](https://github.com/tahaghula/one-yes#what-i-found) interrupted the same scenario at 164 points and checked that only the approved refund was paid, once.
+- **[Activity recognition](https://github.com/tahaghula/activity-recognition)** uses phone sensor readings to identify movement. I held nine people out of training. The model classified 2,799 of their 2,947 readings correctly. [Why the split matters](https://github.com/tahaghula/activity-recognition/blob/main/docs/how-it-was-measured.md)
+- **[Hold My Push](https://github.com/tahaghula/hold-my-push)** asks for a decision before a coding agent runs certain commands. It caught 149 of 150 risky commands on the [first test](https://github.com/tahaghula/hold-my-push/blob/main/docs/how-it-was-measured.md). [Try the demo](https://tahaghula.github.io/hold-my-push/) · [What the test missed](https://github.com/tahaghula/hold-my-push/blob/main/docs/lessons.md)
+- **[Cited CV](https://github.com/tahaghula/cited-cv)** builds a CV from Markdown and checks that each claim has supporting evidence. The tests read the exported PDF back on Linux, macOS and Windows. I haven't tested it in an employer's screening system.
 
-[linkedin.com/in/taha-ghula](https://www.linkedin.com/in/taha-ghula)
+## Current work
+
+- An Arabic and English tutoring marketplace for Oman, for web and mobile. It's still in development.
+- A personal assistant that asks me to approve specific actions. I'm testing where those rules fall short.
+- A software development internship at [ElectraGlobe](https://electraglobe.com), working on its website, CableHero and Drox.
