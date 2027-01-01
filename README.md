@@ -10,6 +10,8 @@ I'm a full-stack and AI engineer finishing my Computer Science degree at Taylor'
 
 **[Sold Twice](https://tahaghula.github.io/sold-twice/)** — Two buyers want the last ticket. Choose the order of their actions and see when a double booking becomes possible. The game simulates the database in JavaScript. The tests compare all 280 possible sequences with PostgreSQL. [Code](https://github.com/tahaghula/sold-twice) · [How I checked the simulation](https://github.com/tahaghula/sold-twice/blob/main/docs/how-it-was-measured.md)
 
+**[Exactly what you said](https://tahaghula.github.io/exactly-what-you-said/)** — Write five rules for a shop's AI help desk, then read what two real models did with those words. I recorded 600 conversations to compare the wordings. A small program, not another model, decides which ones went right. [Code](https://github.com/tahaghula/exactly-what-you-said) · [How I measured it](https://github.com/tahaghula/exactly-what-you-said/blob/main/docs/how-it-was-measured.md)
+
 ## AI and data
 
 - **[One Yes](https://github.com/tahaghula/one-yes)** asks for approval before issuing a refund. I built it with LangGraph and again without it. [The crash test](https://github.com/tahaghula/one-yes#what-i-found) interrupted the same scenario at 164 points and checked that only the approved refund was paid, once.
